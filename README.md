@@ -15,3 +15,7 @@ bun run pages:preview
 ```
 
 The generated site is public but asks search engines not to index it. Do not add private repository URLs, internal notes, exams, solutions, credentials, or personal data.
+
+## Tooling version
+
+The package and reusable Pages workflow are pinned to `course-tooling@v0.9.2`. The portal continues to use `litec-course-portal`; rebuilding applies the shared release without changing course links.
